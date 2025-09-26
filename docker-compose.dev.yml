@@ -1,0 +1,45 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:14-alpine
+    container_name: fundflow-postgres-dev
+    environment:
+      POSTGRES_DB: fundflow_dev
+      POSTGRES_USER: fundflow
+      POSTGRES_PASSWORD: password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./backend/database/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+    networks:
+      - fundflow-network
+
+  redis:
+    image: redis:6-alpine
+    container_name: fundflow-redis-dev
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - fundflow-network
+
+  adminer:
+    image: adminer
+    container_name: fundflow-adminer-dev
+    ports:
+      - "8080:8080"
+    networks:
+      - fundflow-network
+    depends_on:
+      - postgres
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  fundflow-network:
+    driver: bridge
