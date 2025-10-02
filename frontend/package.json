@@ -35,6 +35,7 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
+    "test:e2e": "echo 'E2E testing not implemented yet'",
     "eject": "react-scripts eject",
     "lint": "eslint src/",
     "format": "prettier --write src/"
