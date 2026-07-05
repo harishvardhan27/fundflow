@@ -325,33 +325,6 @@ For technical support and questions:
 - Polygon team for scalable blockchain infrastructure
 - Open source community for various tools and libraries
 
-## 🔮 Roadmap
-
-### Phase 1 (Q1 2024) - Foundation ✅
-- Core smart contract development
-- Basic web dashboard
-- Aadhaar integration
-- Pilot deployment
-
-### Phase 2 (Q2 2024) - Expansion 🚧
-- Mobile application
-- Multi-department integration
-- Advanced analytics
-- State government onboarding
-
-### Phase 3 (Q3 2024) - Scale 📋
-- Full hierarchical implementation
-- Citizen transparency portal
-- Advanced audit features
-- Multi-state deployment
-
-### Phase 4 (Q4 2024) - Optimization 🔮
-- Performance optimization
-- AI/ML integration
-- International standards compliance
-- Full production deployment
-
----
 
 **FundFlow** - Transforming Government Fund Management Through Blockchain Technology
 
